@@ -17,7 +17,7 @@
 
 
 
-## µWind Integration
+## Winding Integration
 ### Issues
 TODO: check all issues below - might be resloved by now
 * Ausgabe "drin1" in VesselConverter.buildAxShellModell
