@@ -25,6 +25,7 @@ TODO: check all issues below - might be resloved by now
     Workaround: Daten in json File bearbeiten
 * update name/id in json file
 * im ExampleSkript wird liner.saveLiner("vessel_1.liner") zum speichern der Liner-Geometrie verwendet; der Befehl heißt aber liner.saveToFile("vessel_1.liner")
+* export Design → beim Runden der Lagendicke mehr Nachkommastellen vorsehen
 
 @sfreund-DLR: also review mail from 23.10.2021
 
